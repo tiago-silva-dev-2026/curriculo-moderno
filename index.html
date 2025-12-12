@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,11 +8,14 @@
 
     <style>
         :root {
-            --primary: #c74586; /* rosa principal */
-            --secondary: #880b4e; /* rosa mais escuro */
+            --primary: #095ac5;
+            /* azul principal */
+            --secondary: #0248b1;
+            /* azul mais escuro */
             --text: #111827;
             --muted: #6B7280;
-            --bg: #FDF2F8; /* fundo rosado bem suave */
+            --bg: #ebf7ff;
+            /* fundo azulado bem suave */
         }
 
         body {
@@ -40,8 +44,8 @@
         }
 
         .avatar-wrapper {
-            width: 96px;
-            height: 96px;
+            width: 108px;
+            height: 108px;
             border-radius: 999px;
             overflow: hidden;
             border: 2px solid #E5E7EB;
@@ -60,9 +64,19 @@
             color: var(--text);
         }
 
+        p {
+            font-size: 14px;
+            margin: 0;
+            text-indent: 20px;
+        }
+
+        .text {
+            font-size: 14px;
+        }
+
         .role {
             margin: 4px 0 8px;
-            font-size: 14px;
+            font-size: 18px;
             font-weight: 600;
             text-transform: uppercase;
             letter-spacing: 0.12em;
@@ -70,12 +84,12 @@
         }
 
         .contact-line {
-            font-size: 13px;
+            font-size: 14px;
             color: var(--muted);
         }
 
         .section-title {
-            font-size: 15px;
+            font-size: 14px;
             font-weight: 700;
             color: var(--secondary);
             margin-bottom: 6px;
@@ -88,7 +102,7 @@
         }
 
         .subinfo {
-            font-size: 12px;
+            font-size: 14px;
             color: var(--muted);
         }
 
@@ -100,14 +114,14 @@
 
         .job-meta {
             margin: 2px 0 6px;
-            font-size: 12px;
+            font-size: 14px;
             color: var(--muted);
         }
 
         ul {
             padding-left: 18px;
             margin: 4px 0 0;
-            font-size: 13px;
+            font-size: 14px;
         }
 
         .skills {
@@ -120,7 +134,7 @@
             padding: 4px 10px;
             border-radius: 999px;
             border: 1px solid var(--secondary);
-            font-size: 12px;
+            font-size: 14px;
             color: var(--secondary);
             background: var(--bg);
         }
@@ -167,71 +181,215 @@
     <div class="container">
         <div class="top-header">
             <div class="avatar-wrapper">
-                <img src="foto-perfil.png" alt="SUA FOTO DE PERFIL">
+                <img src="foto-linkedin.jpg" alt="SUA FOTO DE PERFIL">
             </div>
             <div>
-                <h1>SEU NOME</h1>
-                <p class="role">CARGO</p>
+                <h1>TIAGO SILVA BATISTA DOS SANTOS</h1>
+                <div class="role">DESENVOLVEDOR FULL STACK</div>
                 <div class="contact-line">
-                    📞 CELULAR • <br>
-                    📧 EMAIL • <br>
-                    📍 ENDEREÇO • <br>
-                    💼 LinkedIn: <a href="https://www.linkedin.com/in/usuario" target="_blank">www.linkedin.com/in/usuario</a><br>
-                    💻 GitHub: <a href="https://github.com/usuario" target="_blank">https://github.com/usuario</a>
+                    📞 Celular: (11) 99420-7034 | (11) 96592-8356<br>
+                    📧 E-mail: tiagosbsantos@outlook.com<br>
+                    📍 Endereço: Cidade Nova Heliópolis - São Paulo/ SP<br>
+                    💼 LinkedIn: <a href="https://www.linkedin.com/in/tiago-silva-batista/"
+                        target="_blank">https://www.linkedin.com/in/tiago-silva-batista/</a><br>
+                    💻 GitHub: <a href="https://github.com/tiago-silva-batista"
+                        target="_blank">https://github.com/tiago-silva-batista</a><br>
+                    💻 Portfólio: <a href="https://tiago-batista.vercel.app/"
+                        target="_blank">https://tiago-batista.vercel.app/</a>
                 </div>
             </div>
         </div>
 
         <div class="section">
             <div class="section-title">Sobre Mim</div>
-            <p style="font-size: 13px; margin: 0;">
-                PRIMEIRO PARAGRAFO SOBRE MIM
+            <p>
+                Desenvolvedor Full Stack Python em formado pela EBAC (Escola Britânica de Artes Criativas e
+                Tecnologia), graduado em Engenharia Civil e Técnico em Edificações. Profissional com perfil comunicativo
+                e organizado.
             </p>
-            <p style="font-size: 13px; margin-top: 6px;">
-                SEGUNDO PARAGRAFO SOBRE MIM
+            <p>
+                Experiência adquirida em projetos acadêmicos, entre os destaques estão a criação e desenvolvimento de
+                um projeto clone do Twitter, com funcionalidades completas de interação entre usuários, incluindo seguir
+                e deixar de seguir perfis, publicar tweets, curtir postagens e adicionar comentários, construída com
+                React
+                e hospedado no Render; uma landing page interativa inspirada no iFood (Efood), simulando todo o fluxo
+                de pedidos com integração via APIs utilizando React e Styled Components; o desenvolvimento de uma
+                plataforma de e-commerce para venda de jogos digitais (EPLAY), construída com TypeScript e APIs para
+                gerenciamento de carrinho, entrega e pagamento; a construção de uma one page responsiva baseada no
+                layout do Disney Plus, com foco em usabilidade e design atrativo utilizando Gulp, SASS e JavaScript.
+            </p>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Formação Acadêmica</div>
+            <div class="text" style="margin-bottom: 6px;">
+                <strong>Desenvolvedor Full Stack Python</strong> — EBAC - Escola Britânica de Artes
+                Criativas e
+                Tecnologia
+                <br>
+                <span class="subinfo">Início: 11/2024 • Conclusão:11/2025 </span>
+            </div>
+
+            <div class="text" style="margin-bottom: 6px;">
+                <strong>Engenharia Civil</strong> — Universidade Anhanguera de São Paulo<br>
+                <span class="subinfo">Início: 07/2014 • Conclusão:12/2019 </span>
+            </div>
+
+            <div class="text">
+                <strong>Técnico em Edificações</strong> — ETEC de Heliópolis<br>
+                <span class="subinfo">Início: 07/2012 • Conclusão:12/2013 </span>
+            </div>
+        </div>
+
+        <!-- <div class="section">
+            <div class="section-title">Competências</div>
+            <div class="skills">
+                <div class="skill">FRONT-END</div>
+                <div class="skill">BACK-END</div>
+                <div class="skill">REACT</div>
+            </div>
+        </div> -->
+
+        <div class="section">
+            <div class="section-title">Projetos Relevantes</div>
+            <div class="text"><strong>Clone Twitter </strong>(<a
+                    href="https://github.com/tiago-silva-batista/twitter-clone" target="_blank">Github</a> /
+                <a href="https://clone-twitter-ebac.vercel.app/" target="_blank">Web</a>)
+                <br>
+            </div>
+            <p>
+                Desenvolvimento de um projeto clone do Twitter, totalmente funcional, simulando a
+                experiência
+                completa da plataforma. O sistema permite interações entre usuários, incluindo a
+                possibilidade de
+                seguir e deixar de seguir perfis, publicar tweets, curtir postagens e adicionar comentários
+                em tempo
+                real. Toda a comunicação entre frontend e backend é feita por meio de APIs, garantindo
+                sincronização das ações e atualização dinâmica da interface. <br>
+            <p style="margin-bottom: 6px;">Tecnologias utilizadas: React (frontend) e backend
+                hospedado no Render.</p>
+            </p>
+
+            <div class="text"><strong>Efood </strong>(<a href="https://github.com/tiago-silva-batista/efood"
+                    target="_blank">Github</a> /
+                <a href="https://efood-kohl-nine.vercel.app/" target="_blank">Web</a>)
+                <br>
+            </div>
+            <p>
+                Desenvolvimento de uma landing page funcional inspirada no site do Ifood, simulando o fluxo
+                completo de um pedido em um restaurante. O projeto inclui página inicial com listagem de
+                restaurantes fictícios, seleção de pratos, carrinho de compras com barra lateral interativa,
+                etapas de
+                entrega, pagamento e confirmação do pedido. Todas as informações são integradas por meio de
+                APIs. <br>
+            <p style="margin-bottom: 6px;">Tecnologias utilizadas: React e Styled Components.</p>
+            </p>
+
+            <div class="text"><strong>Eplay </strong>(<a href="https://github.com/tiago-silva-batista/eplay"
+                    target="_blank">Github</a> /
+                <a href="https://eplay-theta-three.vercel.app/" target="_blank">Web</a>)
+                <br>
+            </div>
+            <p>
+                Desenvolvimento de uma página de e-commerce funcional voltada para a venda de jogos
+                digitais,
+                simulando o fluxo completo de uma compra. O projeto inclui uma página inicial com listagem
+                de
+                jogos fictícios, exibição detalhada dos produtos, carrinho de compras com barra lateral
+                interativa,
+                etapas de entrega, pagamento (com opção de boleto bancário ou cartão de crédito) e
+                confirmação
+                do pedido. Todas as informações são integradas por meio de APIs.
+            <p style="margin-bottom: 6px;">Tecnologias utilizadas: TypeScript.</p>
+            </p>
+
+            <div class="text"><strong>Clone Disney Plus </strong>(<a
+                    href="https://github.com/tiago-silva-batista/clone_disneyplus" target="_blank">Github</a> /
+                <a href="https://clone-disneyplus-rust-chi.vercel.app/" target="_blank">Web</a>)
+                <br>
+            </div>
+            <p>
+                Desenvolvimento de uma página única (one page) inspirada no layout do site Disney Plus, com
+                foco
+                em design responsivo e experiência de usuário. O projeto inclui seções de destaque com
+                banners
+                de filmes e séries, planos de assinatura simulados e uma seção de perguntas frequentes (FAQ)
+                com respostas interativas. Todo o conteúdo é organizado de forma dinâmica e visualmente
+                atrativa.
+            <p style="margin-bottom: 6px;">Tecnologias utilizadas: Gulp, SASS e JavaScript.</p>
             </p>
         </div>
 
         <div class="section">
             <div class="section-title">Experiência Profissional</div>
-            <p class="job-title">LOCAL</p>
-            <p class="job-meta"><strong>Cargo:</strong> NOME DO CARGO | <em>MM/YYYY - Atual</em></p>
+            <div class="job-title">Autônomo</div>
+            <div class="job-meta"><strong>Cargo:</strong> Freelancer | <em>12/2025 - Atual</em></div>
             <ul>
-                <li>ATIVIDADE 1</li>
-                <li>ATIVIDADE 2 </li>
+                <li>Criação e manutenção de interfaces web utilizando HTML, CSS, JavaScript e React.</li>
+                <li>Atuo no desenvolvimento de páginas responsivas, componentes reutilizáveis, otimização de
+                    performance, integração com APIs e implementação das melhores práticas de usabilidade e
+                    acessibilidade.</li>
+                <li>Presto serviços sob demanda para empresas e projetos individuais, garantindo entregas ágeis e
+                    soluções modernas.</li>
+            </ul><br>
+
+            <div class="job-title">Aquarius Usinagem e Estamparia LTDA</div>
+            <div class="job-meta"><strong>Cargo:</strong> Operador de Máquinas | <em>05/2024 - 07/2025</em></div>
+            <ul>
+                <li>Atuação na operação de máquinas e equipamentos industriais no segmento de usinagem e
+                    estamparia. </li>
+                <li>Responsável por operar furadeiras, rosqueadeiras, tornos, prensas e demais ferramentas,
+                    garantindo a conformidade das peças produzidas de acordo com especificações técnicas e padrões
+                    de qualidade.</li>
+                <li>Apoio na manutenção preventiva básica dos equipamentos e controle de insumos utilizados no
+                    processo produtivo. </li>
             </ul>
 
-            <p class="job-title" style="margin-top: 10px;">LOCAL DE TRABALHO</p>
+            <!-- <p class="job-title" style="margin-top: 10px;">LOCAL DE TRABALHO</p>
             <p class="job-meta"><strong>Cargo:</strong> NOME DO CARGO | <em>MM/YYYY - MM/YYYY</em></p>
             <ul>
                 <li>PRIMEIRA ATIVIDADE</li>
                 <li>SEGUNDA ATIVIDADE</li>
-            </ul>
+            </ul> -->
         </div>
 
         <div class="section">
-            <div class="section-title">Competências</div>
-            <div class="skills">
-                <div class="skill">COMPETENCIA1</div>
-                <div class="skill">COMPETENCIA2</div>
+            <div class="section-title">Idiomas</div>
+            <div class="text">
+                <strong>Inglês:</strong> Compreende: básico | Leitura: intermediário | Fala: básico
+                <br>
+            </div>
+            <div class="text">
+                <strong>Espanhol:</strong> Compreende: básico | Leitura: intermediário | Fala: básico<br>
             </div>
         </div>
 
         <div class="section">
-            <div class="section-title">Formação Acadêmica</div>
-            <p style="font-size: 13px; margin: 0;">
-                <strong>UNIVERDIDADE</strong> — CURSO<br>
-                <span class="subinfo">Início: MM/YYYY • Conclusão:MM/YYYY </span>
-            </p>
+            <div class="section-title">Competências</div>
+            <div class="text">
+                <strong>Linguagens:</strong> HTML, CSS, JavaScript, TypeScript, Python, SASS, LESS, ES6+
+                <br>
+            </div>
+            <div class="text">
+                <strong>Ferramentas:</strong> Gulp, Grunt, Ajax, Figma <br>
+            </div>
+            <div class="text">
+                <strong>Metodologias:</strong> E2E <br>
+            </div>
+            <div class="text">
+                <strong>Tecnologias:</strong> jQuery, Bootstrap, VueJS, React, Redux <br>
+            </div>
         </div>
 
         <div class="section">
-            <div class="section-title">Conquistas e Cursos</div>
-            <ul>
-                <li><strong>CURSO1</strong> — LOCAL</li>
-                <li><strong>CURSO2</strong> — LOCAL</li>
-             
-            </ul>
-        </div> 
+            <div class="section-title">Cursos/Atividades Complementares</div>
+            <div class="text">
+                <strong>Programação em Python</strong> — Udemy - 2024
+            </div>
+            <div class="text">
+                <strong>Desenvolvedor em Flutter</strong> — Udemy - 2024
+            </div>
+        </div>
 </body>
+
 </html>
